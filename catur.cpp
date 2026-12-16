@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -124,12 +123,10 @@ void printRoute() {
 
 int main() {
     int startX, startY, choice;
-
-    cout << "=== KNIGHT'S TOUR ===\n";
     cout << "1. Open Tour\n";
     cout << "2. Closed Tour\n";
 
-    cout << "Pilih jenis perjalanan: ";
+    cout << "Pilih Tour: ";
     cin >> choice;
 
     if (choice != 1 && choice != 2) {
@@ -137,7 +134,7 @@ int main() {
         return 0;
     }
 
-    cout << "Masukkan posisi awal kuda (baris kolom): ";
+    cout << "posisi awal kuda: ";
     cin >> startX >> startY;
 
     startX--;
