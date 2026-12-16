@@ -35,11 +35,10 @@ Program menampilkan panjang dan elemen dari subsequence meningkat terpanjang tan
 ### Contoh Input
 
 ```text
-=== KNIGHT'S TOUR ===
 1. Open Tour
 2. Closed Tour
 Pilih jenis perjalanan: 2
-Masukkan posisi awal kuda (baris kolom): 8 2
+posisi awal kuda: 8 2
 ```
 
 ### Output
