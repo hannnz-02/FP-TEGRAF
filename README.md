@@ -1,4 +1,29 @@
 # FP-TEGRAF
+
+## Cara Penggunaan Subsec
+
+1. Jalankan program menggunakan compiler C++.
+2. Masukkan jumlah elemen array.
+3. Masukkan elemen-elemen array yang ingin diproses.
+4. Program akan mencari subsequence meningkat terpanjang menggunakan algoritma Dynamic Programming.
+
+### Contoh Input
+
+```text
+Masukkan jumlah elemen: 8
+Masukkan elemen array:
+10 22 9 33 21 50 41 60
+```
+
+### Output
+
+```text
+Panjang subsequence terpanjang: 5
+Subsequence: 10 22 33 50 60
+```
+
+Program menampilkan panjang dan elemen dari subsequence meningkat terpanjang tanpa mengubah urutan elemen pada array asli.
+
 ## Cara Penggunaan Catur
 
 1. Jalankan program menggunakan compiler C++.
